@@ -1,0 +1,8 @@
+[2026-03-10 06:15] zone=A1 duration=18m flow=normal result=ok
+[2026-03-10 06:40] zone=B2 duration=22m flow=normal result=ok
+[2026-03-11 06:20] zone=C1 duration=15m flow=high result=ok
+[2026-03-11 18:10] zone=D4 duration=20m flow=low result=check_filter
+[2026-03-12 06:10] zone=A1 duration=12m flow=normal result=ok
+[2026-03-12 06:28] zone=B2 duration=16m flow=normal result=ok
+[2026-03-13 06:05] zone=C1 duration=0m flow=off result=rain_skip
+[2026-03-14 06:12] zone=D4 duration=14m flow=normal result=ok
