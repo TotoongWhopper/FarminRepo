@@ -1,0 +1,9 @@
+date,plot,depth_cm,moisture_percent,ph,notes
+2026-03-10,A1,10,31,6.4,slightly dry surface
+2026-03-10,A1,25,38,6.5,good root moisture
+2026-03-11,B2,10,27,6.7,needs evening water
+2026-03-11,B2,25,35,6.8,stable
+2026-03-12,C1,10,42,6.3,recent rain
+2026-03-12,C1,25,44,6.3,excellent moisture
+2026-03-13,D4,10,29,6.9,add mulch suggested
+2026-03-13,D4,25,34,7.0,acceptable
