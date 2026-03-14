@@ -1,0 +1,30 @@
+{
+  "updated_at": "2026-03-15T08:25:00Z",
+  "items": [
+    {
+      "name": "onion_seed_packets",
+      "quantity": 12,
+      "unit": "packs"
+    },
+    {
+      "name": "organic_compost",
+      "quantity": 18,
+      "unit": "bags"
+    },
+    {
+      "name": "drip_tape_rolls",
+      "quantity": 7,
+      "unit": "rolls"
+    },
+    {
+      "name": "mulch_bales",
+      "quantity": 9,
+      "unit": "bales"
+    },
+    {
+      "name": "tomato_cages",
+      "quantity": 24,
+      "unit": "units"
+    }
+  ]
+}
